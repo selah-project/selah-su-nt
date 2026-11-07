@@ -1,0 +1,429 @@
+{:lang :su,
+ :book :romans,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τί" "naha"]
+   ["οὖν" "mangka"]
+   ["ἐροῦμεν;" "urang bakal nyarita"]
+   ["ἐπιμένωμεν" "urang tetep cicing"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ," "dosa"]
+   ["ἵνα" "sangkan"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "asih"]
+   ["πλεονάσῃ;" "ngalebihan"]],
+  2
+  [["μὴ" "upami"]
+   ["γένοιτο·" "moal kajadien"]
+   ["οἵτινες" "anu"]
+   ["ἀπεθάνομεν" "urang geus paeh"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ," "dosa"]
+   ["πῶς" "kumaha"]
+   ["ἔτι" "deui"]
+   ["ζήσομεν" "urang bakal hirup"]
+   ["ἐν" "dina"]
+   ["αὐτῇ;" "eta"]],
+  3
+  [["ἢ" "atawa"]
+   ["ἀγνοεῖτε" "arandonymean teu nyaho"]
+   ["ὅτι" "yen"]
+   ["ὅσοι" "sabaraha loba"]
+   ["ἐβαπτίσθημεν" "urang dibaptis"]
+   ["εἰς" "ka"]
+   ["Χριστὸν" "Kristus"]
+   ["Ἰησοῦν" "Yesus"]
+   ["εἰς" "ka"]
+   ["τὸν" "[art.]"]
+   ["θάνατον" "paeh"]
+   ["αὐτοῦ" "Na"]
+   ["ἐβαπτίσθημεν;" "urang dibaptis"]],
+  4
+  [["συνετάφημεν" "urang dikubur babarengan"]
+   ["οὖν" "mangka"]
+   ["αὐτῷ" "Jeungna"]
+   ["διὰ" "ku"]
+   ["τοῦ" "[art.]"]
+   ["βαπτίσματος" "baptisan"]
+   ["εἰς" "ka"]
+   ["τὸν" "[art.]"]
+   ["θάνατον," "paeh"]
+   ["ἵνα" "sangkan"]
+   ["ὥσπερ" "sapertos"]
+   ["ἠγέρθη" "dibangunkeun"]
+   ["Χριστὸς" "Kristus"]
+   ["ἐκ" "ti"]
+   ["νεκρῶν" "para maot"]
+   ["διὰ" "ku"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "kamulyaan"]
+   ["τοῦ" "[art.]"]
+   ["πατρός," "Ram"]
+   ["οὕτως" "kitu ogé"]
+   ["καὶ" "ogé"]
+   ["ἡμεῖς" "urang"]
+   ["ἐν" "dina"]
+   ["καινότητι" "kabaruhan"]
+   ["ζωῆς" "hirup"]
+   ["περιπατήσωμεν." "urang leumpang"]],
+  5
+  [["εἰ" "upami"]
+   ["γὰρ" "sabab"]
+   ["σύμφυτοι" "kapayu jeung"]
+   ["γεγόναμεν" "urang jadi"]
+   ["τῷ" "[art.]"]
+   ["ὁμοιώματι" "sarupa"]
+   ["τοῦ" "[art.]"]
+   ["θανάτου" "paeh"]
+   ["αὐτοῦ," "Na"]
+   ["ἀλλὰ" "tapi"]
+   ["καὶ" "ogé"]
+   ["τῆς" "[art.]"]
+   ["ἀναστάσεως" "kabangkitan"]
+   ["ἐσόμεθα·" "urang bakal jadi"]],
+  6
+  [["τοῦτο" "ieu"]
+   ["γινώσκοντες," "nyaho"]
+   ["ὅτι" "yen"]
+   ["ὁ" "[art.]"]
+   ["παλαιὸς" "kolot"]
+   ["ἡμῶν" "urang"]
+   ["ἄνθρωπος" "manusa"]
+   ["συνεσταυρώθη," "disalib babarengan"]
+   ["ἵνα" "sangkan"]
+   ["καταργηθῇ" "dipupus"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "awak"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας," "dosa"]
+   ["τοῦ" "[art.]"]
+   ["μηκέτι" "moal deui"]
+   ["δουλεύειν" "ngawula"]
+   ["ἡμᾶς" "urang"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ·" "dosa"]],
+  7
+  [["ὁ" "[art.]"]
+   ["γὰρ" "sabab"]
+   ["ἀποθανὼν" "nu geus paeh"]
+   ["δεδικαίωται" "geus dibenerkeun"]
+   ["ἀπὸ" "ti"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας." "dosa"]],
+  8
+  [["εἰ" "upami"]
+   ["δὲ" "tapi"]
+   ["ἀπεθάνομεν" "urang geus paeh"]
+   ["σὺν" "babarengan jeung"]
+   ["Χριστῷ," "Kristus"]
+   ["πιστεύομεν" "urang percaya"]
+   ["ὅτι" "yen"]
+   ["καὶ" "ogé"]
+   ["συζήσομεν" "urang bakal hirup babarengan"]
+   ["αὐτῷ·" "Jeungna"]],
+  9
+  [["εἰδότες" "nyaho"]
+   ["ὅτι" "yen"]
+   ["Χριστὸς" "Kristus"]
+   ["ἐγερθεὶς" "geus dibangunkeun"]
+   ["ἐκ" "ti"]
+   ["νεκρῶν" "para maot"]
+   ["οὐκέτι" "moal deui"]
+   ["ἀποθνῄσκει," "paeh"]
+   ["θάνατος" "paeh"]
+   ["αὐτοῦ" "Na"]
+   ["οὐκέτι" "moal deui"]
+   ["κυριεύει." "ngawasa"]],
+  10
+  [["ὃ" "anu"]
+   ["γὰρ" "sabab"]
+   ["ἀπέθανεν," "paeh"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ" "dosa"]
+   ["ἀπέθανεν" "paeh"]
+   ["ἐφάπαξ·" "sakali"]
+   ["ὃ" "nu"]
+   ["δὲ" "tapi"]
+   ["ζῇ," "hirup"]
+   ["ζῇ" "hirup"]
+   ["τῷ" "[art.]"]
+   ["θεῷ." "Allah"]],
+  11
+  [["οὕτως" "kitu"]
+   ["καὶ" "ogé"]
+   ["ὑμεῖς" "anjeun"]
+   ["λογίζεσθε" "nganggap"]
+   ["ἑαυτοὺς" "diri anjeun"]
+   ["εἶναι" "mangrupa"]
+   ["νεκροὺς" "paéh"]
+   ["μὲν" "mangka"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ" "dosa"]
+   ["ζῶντας" "hirup"]
+   ["δὲ" "tapi"]
+   ["τῷ" "[art.]"]
+   ["θεῷ" "Gusti Allah"]
+   ["ἐν" "dina"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ." "Yesus"]],
+  12
+  [["μὴ" "ulah"]
+   ["οὖν" "mangka"]
+   ["βασιλευέτω" "kudu ngawasa"]
+   ["ἡ" "[art.]"]
+   ["ἁμαρτία" "dosa"]
+   ["ἐν" "dina"]
+   ["τῷ" "[art.]"]
+   ["θνητῷ" "fana"]
+   ["ὑμῶν" "anjeun"]
+   ["σώματι" "awak"]
+   ["εἰς" "pikeun"]
+   ["τὸ" "[art.]"]
+   ["ὑπακούειν" "taat"]
+   ["ταῖς" "[art.]"]
+   ["ἐπιθυμίαις" "kahayang nu dilarang"]
+   ["αὐτοῦ," "na"]],
+  13
+  [["μηδὲ" "ogé ulah"]
+   ["παριστάνετε" "sadiakeun"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "anggota awak"]
+   ["ὑμῶν" "anjeun"]
+   ["ὅπλα" "sanjata"]
+   ["ἀδικίας" "kadzaliman"]
+   ["τῇ" "[art.]"]
+   ["ἁμαρτίᾳ," "dosa"]
+   ["ἀλλὰ" "tapi"]
+   ["παραστήσατε" "sadiakeun"]
+   ["ἑαυτοὺς" "diri anjeun"]
+   ["τῷ" "[art.]"]
+   ["θεῷ" "Gusti Allah"]
+   ["ὡσεὶ" "saperti"]
+   ["ἐκ" "ti"]
+   ["νεκρῶν" "paéh"]
+   ["ζῶντας" "hieup"]
+   ["καὶ" "jeung"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "anggota awak"]
+   ["ὑμῶν" "anjeun"]
+   ["ὅπλα" "sanjata"]
+   ["δικαιοσύνης" "kabeneran"]
+   ["τῷ" "[art.]"]
+   ["θεῷ·" "Gusti Allah"]],
+  14
+  [["ἁμαρτία" "dosa"]
+   ["γὰρ" "sabab"]
+   ["ὑμῶν" "anjeun"]
+   ["οὐ" "moal"]
+   ["κυριεύσει," "ngawasa"]
+   ["οὐ" "teu"]
+   ["γάρ" "sabab"]
+   ["ἐστε" "anjeun"]
+   ["ὑπὸ" "dina"]
+   ["νόμον" "hukum"]
+   ["ἀλλὰ" "tapi"]
+   ["ὑπὸ" "dina"]
+   ["χάριν." "kimah"]],
+  15
+  [["Τί" "naha"]
+   ["οὖν;" "mangka"]
+   ["ἁμαρτήσωμεν" "urang dosa"]
+   ["ὅτι" "sabab"]
+   ["οὐκ" "teu"]
+   ["ἐσμὲν" "urang aya"]
+   ["ὑπὸ" "dina"]
+   ["νόμον" "hukum"]
+   ["ἀλλὰ" "tapi"]
+   ["ὑπὸ" "dina"]
+   ["χάριν;" "kimah"]
+   ["μὴ" "ulah"]
+   ["γένοιτο." "jadi"]],
+  16
+  [["οὐκ" "teu"]
+   ["οἴδατε" "anjeun nyaho"]
+   ["ὅτι" "yén"]
+   ["ᾧ" "nu"]
+   ["παριστάνετε" "anjeun nyadiakeun"]
+   ["ἑαυτοὺς" "diri anjeun"]
+   ["δούλους" "batur tumpakan"]
+   ["εἰς" "pikeun"]
+   ["ὑπακοήν," "katuurutan"]
+   ["δοῦλοί" "batur tumpakan"]
+   ["ἐστε" "anjeun"]
+   ["ᾧ" "nu"]
+   ["ὑπακούετε," "anjeun tatat"]
+   ["ἤτοι" "b)"]
+   ["ἁμαρτίας" "dosa"]
+   ["εἰς" "nu ngabalukarkeun"]
+   ["θάνατον" "pati"]
+   ["ἢ" "atawa"]
+   ["ὑπακοῆς" "katuurutan"]
+   ["εἰς" "nu ngabalukarkeun"]
+   ["δικαιοσύνην;" "kabeneran"]],
+  17
+  [["χάρις" "kimah"]
+   ["δὲ" "tapi"]
+   ["τῷ" "[art.]"]
+   ["θεῷ" "Gusti Allah"]
+   ["ὅτι" "sabab"]
+   ["ἦτε" "anjeun kungsi"]
+   ["δοῦλοι" "batur tumpakan"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας" "dosa"]
+   ["ὑπηκούσατε" "anjeun kungsi tatat"]
+   ["δὲ" "tapi"]
+   ["ἐκ" "ti"]
+   ["καρδίας" "jerohan haté"]
+   ["εἰς" "ka"]
+   ["ὃν" "nu"]
+   ["παρεδόθητε" "anjeun diserahkeun"]
+   ["τύπον" "pola"]
+   ["διδαχῆς," "atikan"]],
+  18
+  [["ἐλευθερωθέντες" "geus dibébaskeun"]
+   ["δὲ" "tapi"]
+   ["ἀπὸ" "ti"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας" "dosa"]
+   ["ἐδουλώθητε" "anjeun dijadikeun batur tumpakan"]
+   ["τῇ" "[art.]"]
+   ["δικαιοσύνῃ·" "kabeneran"]],
+  19
+  [["ἀνθρώπινον" "manusiawi"]
+   ["λέγω" "abdi nyaritakeunana"]
+   ["διὰ" "alatan"]
+   ["τὴν" "[art.]"]
+   ["ἀσθένειαν" "kaleuleuwina"]
+   ["τῆς" "[art.]"]
+   ["σαρκὸς" "daging"]
+   ["ὑμῶν." "anjeunjeunana"]
+   ["ὥσπερ" "sampéka"]
+   ["γὰρ" "sabab"]
+   ["παρεστήσατε" "anjeunjeunana geus midangkeun"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "anggota-anggota awak"]
+   ["ὑμῶν" "anjeunjeunana"]
+   ["δοῦλα" "salaku abdi"]
+   ["τῇ" "[art.]"]
+   ["ἀκαθαρσίᾳ" "kakotoran"]
+   ["καὶ" "jeung"]
+   ["τῇ" "[art.]"]
+   ["ἀνομίᾳ" "karusakan hukum"]
+   ["εἰς" "pikeun"]
+   ["τὴν" "[art.]"]
+   ["ἀνομίαν," "karusakan hukum"]
+   ["οὕτως" "jig kitu ogé"]
+   ["νῦν" "kiwari"]
+   ["παραστήσατε" "midangkeun"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "anggota-anggota awak"]
+   ["ὑμῶν" "anjeunjeunana"]
+   ["δοῦλα" "salaku abdi"]
+   ["τῇ" "[art.]"]
+   ["δικαιοσύνῃ" "kabeneran"]
+   ["εἰς" "pikeun"]
+   ["ἁγιασμόν." "kasucian"]],
+  20
+  [["ὅτε" "nalika"]
+   ["γὰρ" "sabab"]
+   ["δοῦλοι" "abdi-abdi"]
+   ["ἦτε" "anjeunjeunana kungsi jadi"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας," "dosa"]
+   ["ἐλεύθεροι" "bébas"]
+   ["ἦτε" "anjeunjeunana kungsi jadi"]
+   ["τῇ" "[art.]"]
+   ["δικαιοσύνῃ." "kabeneran"]],
+  21
+  [["τίνα" "naha"]
+   ["οὖν" "mangka"]
+   ["καρπὸν" "buah"]
+   ["εἴχετε" "anjeunjeunana boga"]
+   ["τότε" "waktu harita"]
+   ["ἐφ'" "dina"]
+   ["οἷς" "hal-hal éta"]
+   ["νῦν" "kiwari"]
+   ["ἐπαισχύνεσθε;" "anjeunjeunana eeueuheun"]
+   ["τὸ" "[art.]"]
+   ["γὰρ" "sabab"]
+   ["τέλος" "pungkasanna"]
+   ["ἐκείνων" "éta sagala"]
+   ["θάνατος." "maot"]],
+  22
+  [["νυνὶ" "tapi ayeuna"]
+   ["δέ," "anjeunjeunana"]
+   ["ἐλευθερωθέντες" "geus dibébéaskeun"]
+   ["ἀπὸ" "ti"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας" "dosa"]
+   ["δουλωθέντες" "geus dijadikeun abdi"]
+   ["δὲ" "anjeunjeunana"]
+   ["τῷ" "[art.]"]
+   ["θεῷ," "Allah"]
+   ["ἔχετε" "anjeunjeunana boga"]
+   ["τὸν" "[art.]"]
+   ["καρπὸν" "buah"]
+   ["ὑμῶν" "anjeunjeunana"]
+   ["εἰς" "pikeun"]
+   ["ἁγιασμόν," "kasucian"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "anjeunjeunana"]
+   ["τέλος" "pungkasanna"]
+   ["ζωὴν" "hirup"]
+   ["αἰώνιον." "langgeng"]],
+  23
+  [["τὰ" "[art.]"]
+   ["γὰρ" "sabab"]
+   ["ὀψώνια" "upah"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας" "dosa"]
+   ["θάνατος," "maot"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "tapi"]
+   ["χάρισμα" "anugrah"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["ζωὴ" "hirup"]
+   ["αἰώνιος" "langgeng"]
+   ["ἐν" "dina"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ" "Yesus"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ" "Gusti"]
+   ["ἡμῶν." "urang"]]}}

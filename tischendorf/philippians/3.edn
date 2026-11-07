@@ -1,0 +1,393 @@
+{:lang :su,
+ :book :philippians,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3a73e1e3e16b2ca45fa2b74e37278b51500c85a4f3e128c075f5d80cd1153e26"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τὸ" "[art.]"]
+   ["λοιπόν," "pamustari"]
+   ["ἀδελφοί" "sadulur-sadulur"]
+   ["μου," "abdi"]
+   ["χαίρετε" "bubuh suka batur-batur"]
+   ["ἐν" "dina"]
+   ["κυρίῳ." "Gusti"]
+   ["τὰ" "[art.]"]
+   ["αὐτὰ" "nu sarua"]
+   ["γράφειν" "nulis"]
+   ["ὑμῖν" "ka aranjeun"]
+   ["ἐμοὶ" "ka abdi"]
+   ["μὲν" "mangka"]
+   ["οὐκ" "henteu"]
+   ["ὀκνηρόν," "males"]
+   ["ὑμῖν" "ka aranjeun"]
+   ["δὲ" "tapi"]
+   ["ἀσφαλές." "aman"]],
+  2
+  [["βλέπετε" "tempo katut awas"]
+   ["τοὺς" "[art.]"]
+   ["κύνας," "anjing-anjing"]
+   ["βλέπετε" "tempo katut awas"]
+   ["τοὺς" "[art.]"]
+   ["κακοὺς" "jalma-jalma goreng"]
+   ["ἐργάτας," "pagawé-pagawé"]
+   ["βλέπετε" "tempo katut awas"]
+   ["τὴν" "[art.]"]
+   ["κατατομήν." "nu diurai"]],
+  3
+  [["ἡμεῖς" "urang"]
+   ["γάρ" "sabab"]
+   ["ἐσμεν" "nya urang"]
+   ["ἡ" "[art.]"]
+   ["περιτομή," "sunat"]
+   ["οἱ" "[art.]"]
+   ["πνεύματι" "roh"]
+   ["θεοῦ" "Allah"]
+   ["λατρεύοντες" "ngawula bakti"]
+   ["καὶ" "jeung"]
+   ["καυχώμενοι" "banga"]
+   ["ἐν" "dina"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ" "Yesus"]
+   ["καὶ" "jeung"]
+   ["οὐκ" "henteu"]
+   ["ἐν" "dina"]
+   ["σαρκὶ" "daging"]
+   ["πεποιθότες," "ngandel puguh"]],
+  4
+  [["καίπερ" "najan kitu kénéh"]
+   ["ἐγὼ" "abdi"]
+   ["ἔχων" "boga"]
+   ["πεποίθησιν" "pangandel"]
+   ["καὶ" "ogé"]
+   ["ἐν" "dina"]
+   ["σαρκί." "daging"]
+   ["εἴ" "lamun"]
+   ["τις" "batur"]
+   ["δοκεῖ" "nyangka"]
+   ["ἄλλος" "batur ti éta"]
+   ["πεποιθέναι" "geus ngandel puguh"]
+   ["ἐν" "dina"]
+   ["σαρκί," "daging"]
+   ["ἐγὼ" "abdi"]
+   ["μᾶλλον·" "leuwih kénéh"]],
+  5
+  [["περιτομῇ" "sunat"]
+   ["ὀκταήμερος," "dalapan-poé-old"]
+   ["ἐκ" "ti"]
+   ["γένους" "katurunan"]
+   ["Ἰσραήλ," "Israil"]
+   ["φυλῆς" "suku"]
+   ["Βενιαμείν," "Benyamin"]
+   ["Ἑβραῖος" "Urang Heber"]
+   ["ἐξ" "ti"]
+   ["Ἑβραίων," "Urang Heber"]
+   ["κατὰ" "nurutkeun"]
+   ["νόμον" "hukum"]
+   ["Φαρισαῖος," "Parisi"]],
+  6
+  [["κατὰ" "nurutkeun"]
+   ["ζῆλος" "kagumulan"]
+   ["διώκων" "ngudag"]
+   ["τὴν" "[art.]"]
+   ["ἐκκλησίαν," "jamaah"]
+   ["κατὰ" "nurutkeun"]
+   ["δικαιοσύνην" "kabeneran"]
+   ["τὴν" "[art.]"]
+   ["ἐν" "dina"]
+   ["νόμῳ" "hukum"]
+   ["γενόμενος" "jadi"]
+   ["ἄμεμπτος." "tanpa cela"]],
+  7
+  [["ἅτινα" "anu-nya"]
+   ["ἦν" "mangtaun"]
+   ["μοι" "ka abdi"]
+   ["κέρδη," "untaung"]
+   ["ταῦτα" "ieu"]
+   ["ἥγημαι" "ku abdi dianggap"]
+   ["διὰ" "ku sabab"]
+   ["τὸν" "[art.]"]
+   ["Χριστὸν" "Kristus"]
+   ["ζημίαν." "karugian"]],
+  8
+  [["ἀλλὰ" "justru"]
+   ["μενοῦνγε" "mangka kitu"]
+   ["καὶ" "ogé"]
+   ["ἡγοῦμαι" "abdi nganggap"]
+   ["πάντα" "sakabéh"]
+   ["ζημίαν" "karugian"]
+   ["εἶναι" "jadi"]
+   ["διὰ" "ku sabab"]
+   ["τὸ" "[art.]"]
+   ["ὑπερέχον" "nu leuwih luhung"]
+   ["τῆς" "[art.]"]
+   ["γνώσεως" "pangaweruh"]
+   ["Χριστοῦ" "Kristus"]
+   ["Ἰησοῦ" "Yesus"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Gusti"]
+   ["μου," "abdi"]
+   ["δι'" "ku sabab"]
+   ["ὃν" "anu"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "sakabéh"]
+   ["ἐζημιώθην," "geus dirugikeun"]
+   ["καὶ" "jeung"]
+   ["ἡγοῦμαι" "abdi nganggap"]
+   ["σκύβαλα" "nu miceun"]
+   ["ἵνα" "sangkan"]
+   ["Χριστὸν" "Kristus"]
+   ["κερδήσω" "meunangkeun"]],
+  9
+  [["καὶ" "jeung"]
+   ["εὑρεθῶ" "kapanggih"]
+   ["ἐν" "dina"]
+   ["αὐτῷ," "manehna"]
+   ["μὴ" "henteu"]
+   ["ἔχων" "mibanda"]
+   ["ἐμὴν" "milik abdi"]
+   ["δικαιοσύνην" "kabeneran"]
+   ["τὴν" "[art.]"]
+   ["ἐκ" "ti"]
+   ["νόμου" "hukum"]
+   ["ἀλλὰ" "tapi"]
+   ["τὴν" "[art.]"]
+   ["διὰ" "ku sabab"]
+   ["πίστεως" "iman"]
+   ["Χριστοῦ," "Kristus"]
+   ["τὴν" "[art.]"]
+   ["ἐκ" "ti"]
+   ["θεοῦ" "Allah"]
+   ["δικαιοσύνην" "kabeneran"]
+   ["ἐπὶ" "dina"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "iman"]],
+  10
+  [["τοῦ" "[art.]"]
+   ["γνῶναι" "pikeun mikawanoh"]
+   ["αὐτὸν" "anjeunna"]
+   ["καὶ" "jeung"]
+   ["τὴν" "[art.]"]
+   ["δύναμιν" "kakuatan"]
+   ["τῆς" "[art.]"]
+   ["ἀναστάσεως" "kabangkitan"]
+   ["αὐτοῦ" "anjeunna"]
+   ["καὶ" "jeung"]
+   ["κοινωνίαν" "babarengan ngalaman"]
+   ["παθημάτων" "pabakas-siksa"]
+   ["αὐτοῦ," "anjeunna"]
+   ["συνμορφιζόμενος" "jadi sarupa"]
+   ["τῷ" "[art.]"]
+   ["θανάτῳ" "pati"]
+   ["αὐτοῦ," "anjeunna"]],
+  11
+  [["εἴπως" "upama bisi-bisi"]
+   ["καταντήσω" "tiasa ngahontal"]
+   ["εἰς" "ka"]
+   ["τὴν" "[art.]"]
+   ["ἐξανάστασιν" "kabangkitan"]
+   ["τὴν" "[art.]"]
+   ["ἐκ" "ti"]
+   ["νεκρῶν." "nu maot"]],
+  12
+  [["Οὐχ" "moal"]
+   ["ὅτι" "yén"]
+   ["ἤδη" "ayeuna geus"]
+   ["ἔλαβον" "kuring geus nampi"]
+   ["ἢ" "atawa"]
+   ["ἤδη" "ayeuna geus"]
+   ["τετελείωμαι," "kuring geus sampurna"]
+   ["διώκω" "kuring ngudag"]
+   ["δὲ" "tapi"]
+   ["εἰ" "upama"]
+   ["καταλάβω," "kuring tiasa ngawasaan"]
+   ["ἐφ'" "ka"]
+   ["ᾧ" "nu"]
+   ["καὶ" "ogé"]
+   ["κατελήμφθην" "kuring geus ditampa"]
+   ["ὑπὸ" "ku"]
+   ["Χριστοῦ" "Kristus"]
+   ["Ἰησοῦ." "Yesus"]],
+  13
+  [["ἀδελφοί," "sadulur-sadulur"]
+   ["ἐγὼ" "abdi"]
+   ["ἐμαυτὸν" "diri abdi sorangan"]
+   ["οὔπω" "can"]
+   ["λογίζομαι" "abdi nganggap"]
+   ["κατειληφέναι·" "geus ngawasaan"]],
+  14
+  [["ἓν" "hiji"]
+   ["δέ," "tapi"]
+   ["τὰ" "[art.]"]
+   ["μὲν" "mangka"]
+   ["ὀπίσω" "nu tukang"]
+   ["ἐπιλανθανόμενος" "meleng"]
+   ["τοῖς" "[art.]"]
+   ["δὲ" "tapi"]
+   ["ἔμπροσθεν" "nu payun"]
+   ["ἐπεκτεινόμενος," "ngajangjangkeun"]
+   ["κατὰ" "nurutkeun"]
+   ["σκοπὸν" "tujuan"]
+   ["διώκω" "abdi ngudag"]
+   ["εἰς" "ka"]
+   ["τὸ" "[art.]"]
+   ["βραβεῖον" "hadiah"]
+   ["τῆς" "[art.]"]
+   ["ἄνω" "luhur"]
+   ["κλήσεως" "undangan"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["ἐν" "dina"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ." "Yesus"]],
+  15
+  [["ὅσοι" "sabaraha loba nu"]
+   ["οὖν" "mangka"]
+   ["τέλειοι," "nu sampurna"]
+   ["τοῦτο" "ieu"]
+   ["φρονῶμεν·" "urang ngahaja mikir"]
+   ["καὶ" "jeung"]
+   ["εἴ" "mun"]
+   ["τι" "ayeuna"]
+   ["ἑτέρως" "ku cara séjén"]
+   ["φρονεῖτε," "arékah mikir"]
+   ["καὶ" "ogé"]
+   ["τοῦτο" "ieu"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Allah"]
+   ["ὑμῖν" "ka ararinyana"]
+   ["ἀποκαλύψει·" "bakal muka cangkewnakeun"]],
+  16
+  [["πλὴν" "ngan ukur"]
+   ["εἰς" "ka"]
+   ["ὃ" "nu"]
+   ["ἐφθάσαμεν," "urang geus ngahontal"]
+   ["τῷ" "[art.]"]
+   ["αὐτῷ" "ka éta"]
+   ["στοιχεῖν." "tetep leumpang saluyu"]],
+  17
+  [["Συνμιμηταί" "Jadi panganut babarengan"]
+   ["μου" "abdi"]
+   ["γίνεσθε," "arah jadi"]
+   ["ἀδελφοί," "sadulur-sadulur"]
+   ["καὶ" "jeung"]
+   ["σκοπεῖτε" "tetep awaskeun"]
+   ["τοὺς" "[art.]"]
+   ["οὕτως" "kitu"]
+   ["περιπατοῦντας" "nu keur leumpang"]
+   ["καθὼς" "lěgěti saperti"]
+   ["ἔχετε" "arékah boga"]
+   ["τύπον" "conto"]
+   ["ἡμᾶς." "ka urang"]],
+  18
+  [["πολλοὶ" "loba"]
+   ["γὰρ" "sabab"]
+   ["περιπατοῦσιν" "leumpang"]
+   ["οὓς" "nu"]
+   ["πολλάκις" "remen"]
+   ["ἔλεγον" "abdi nyaritakeun"]
+   ["ὑμῖν," "ka ararinyana"]
+   ["νῦν" "ayeuna"]
+   ["δὲ" "tapi"]
+   ["καὶ" "ogé"]
+   ["κλαίων" "bari eureunkeun sisi"]
+   ["λέγω," "abdi nyaritakeun"]
+   ["τοὺς" "[art.]"]
+   ["ἐχθροὺς" "musuh"]
+   ["τοῦ" "[art.]"]
+   ["σταυροῦ" "salib"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristus"]],
+  19
+  [["ὧν" "nu"]
+   ["τὸ" "[art.]"]
+   ["τέλος" "tungtungna"]
+   ["ἀπώλεια," "karuksakan"]
+   ["ὧν" "nu"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "allahnana"]
+   ["ἡ" "[art.]"]
+   ["κοιλία" "beuteung"]
+   ["καὶ" "jeung"]
+   ["ἡ" "[art.]"]
+   ["δόξα" "kamulyaan"]
+   ["ἐν" "dina"]
+   ["τῇ" "[art.]"]
+   ["αἰσχύνῃ" "kahinaan"]
+   ["αὐτῶν," "maranéhna"]
+   ["οἱ" "nu"]
+   ["τὰ" "[art.]"]
+   ["ἐπίγεια" "duniawi"]
+   ["φρονοῦντες." "mikirkeun"]],
+  20
+  [["ἡμῶν" "urang"]
+   ["γὰρ" "sabab"]
+   ["τὸ" "[art.]"]
+   ["πολίτευμα" "kawargaan"]
+   ["ἐν" "dina"]
+   ["οὐρανοῖς" "langit"]
+   ["ὑπάρχει," "aya"]
+   ["ἐξ" "ti"]
+   ["οὗ" "anu"]
+   ["καὶ" "ogé"]
+   ["σωτῆρα" "Jurujalamet"]
+   ["ἀπεκδεχόμεθα" "kami ngaharepakeun"]
+   ["κύριον" "Gusti"]
+   ["Ἰησοῦν" "Yesus"]
+   ["Χριστόν," "Kristus"]],
+  21
+  [["ὃς" "anu"]
+   ["μετασχηματίσει" "baris ngarobah"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "awak"]
+   ["τῆς" "[art.]"]
+   ["ταπεινώσεως" "kahinaan"]
+   ["ἡμῶν" "urang"]
+   ["σύνμορφον" "sarupa"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "awak"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "kamulyaan"]
+   ["αὐτοῦ" "-Na"]
+   ["κατὰ" "numutkeun"]
+   ["τὴν" "[art.]"]
+   ["ἐνέργειαν" "kakuatan gawé"]
+   ["τοῦ" "[art.]"]
+   ["δύνασθαι" "bisa"]
+   ["αὐτὸν" "manéhna"]
+   ["καὶ" "sarta"]
+   ["ὑποτάξαι" "nyumputakeun di handapeun"]
+   ["αὐτῷ" "manéhna"]
+   ["τὰ" "[art.]"]
+   ["πάντα." "sagala"]]}}

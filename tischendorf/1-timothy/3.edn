@@ -1,0 +1,254 @@
+{:lang :su,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "terversa"]
+   ["ὁ" "[art.]"]
+   ["λόγος·" "carita"]
+   ["εἴ" "mun"]
+   ["τις" "batur"]
+   ["ἐπισκοπῆς" "pengawasan"]
+   ["ὀρέγεται," "ngahoyong"]
+   ["καλοῦ" "hadé"]
+   ["ἔργου" "gawé"]
+   ["ἐπιθυμεῖ." "karesep"]],
+  2
+  [["δεῖ" "kudu"]
+   ["οὖν" "mangka"]
+   ["τὸν" "[art.]"]
+   ["ἐπίσκοπον" "pengawas"]
+   ["ἀνεπίλημπτον" "tanpa cela"]
+   ["εἶναι," "jadi"]
+   ["μιᾶς" "hiji"]
+   ["γυναικὸς" "awéwé"]
+   ["ἄνδρα," "lalaki"]
+   ["νηφάλιον," "eling"]
+   ["σώφρονα," "wijaksana"]
+   ["κόσμιον," "tertib"]
+   ["φιλόξενον," "bogaeun batur"]
+   ["διδακτικόν," "pandai ngajar"]],
+  3
+  [["μὴ" "ulah"]
+   ["πάροινον," "tukang nginum beuteung"]
+   ["μὴ" "ulah"]
+   ["πλήκτην," "tukang nyerang"]
+   ["ἀλλὰ" "tapi"]
+   ["ἐπιεικῆ," "lembut haté"]
+   ["ἄμαχον," "teu resep perang"]
+   ["ἀφιλάργυρον," "teu mikaresepeun duit"]],
+  4
+  [["τοῦ" "[art.]"]
+   ["ἰδίου" "sorangan"]
+   ["οἴκου" "imah"]
+   ["καλῶς" "kalawan hadé"]
+   ["προϊστάμενον," "nangtung ngawurukan"]
+   ["τέκνα" "budak"]
+   ["ἔχοντα" "mibanda"]
+   ["ἐν" "dina"]
+   ["ὑποταγῇ" "kapatuhan"]
+   ["μετὰ" "kalawan"]
+   ["πάσης" "sagala"]
+   ["σεμνότητος·" "kamuliaan"]],
+  5
+  [["εἰ" "mun"]
+   ["δέ" "tapi"]
+   ["τις" "batur"]
+   ["τοῦ" "[art.]"]
+   ["ἰδίου" "sorangan"]
+   ["οἴκου" "imah"]
+   ["προστῆναι" "ngawurukan"]
+   ["οὐκ" "teu"]
+   ["οἶδεν," "nyaho"]
+   ["πῶς" "kumaha carana"]
+   ["ἐκκλησίας" "jamaah"]
+   ["θεοῦ" "Allah"]
+   ["ἐπιμελήσεται;" "baris ngurus"]],
+  6
+  [["μὴ" "ulah"]
+   ["νεόφυτον," "nu anyar tatamba"]
+   ["ἵνα" "sangkan"]
+   ["μὴ" "ulah"]
+   ["τυφωθεὶς" "nyebek hate"]
+   ["εἰς" "ka"]
+   ["κρίμα" "hukuman"]
+   ["ἐμπέσῃ" "ragrag"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "iblis"]],
+  7
+  [["δεῖ" "kudu"]
+   ["δὲ" "ogé"]
+   ["καὶ" "ogé"]
+   ["μαρτυρίαν" "sasaksi"]
+   ["καλὴν" "hadé"]
+   ["ἔχειν" "mibanda"]
+   ["ἀπὸ" "ti"]
+   ["τῶν" "[art.]"]
+   ["ἔξωθεν," "ti luar"]
+   ["ἵνα" "sangkan"]
+   ["μὴ" "ulah"]
+   ["εἰς" "ka"]
+   ["ὀνειδισμὸν" "hinaan"]
+   ["ἐμπέσῃ" "ragrag"]
+   ["καὶ" "ogé"]
+   ["παγίδα" "jebakan"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "iblis"]],
+  8
+  [["διακόνους" "pangawula"]
+   ["ὡσαύτως" "kitu ogé"]
+   ["σεμνούς," "mulya"]
+   ["μὴ" "ulah"]
+   ["διλόγους," "bocor baham"]
+   ["μὴ" "ulah"]
+   ["οἴνῳ" "anggur"]
+   ["πολλῷ" "loba"]
+   ["προσέχοντας," "resep kana"]
+   ["μὴ" "ulah"]
+   ["αἰσχροκερδεῖς," "resep ka untung hina"]],
+  9
+  [["ἔχοντας" "mibanda"]
+   ["τὸ" "[art.]"]
+   ["μυστήριον" "rahasia"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "imann"]
+   ["ἐν" "dina"]
+   ["καθαρᾷ" "beresih"]
+   ["συνειδήσει." "haté nurani"]],
+  10
+  [["καὶ" "jeung"]
+   ["οὗτοι" "maranéhna ieu"]
+   ["δὲ" "tapi"]
+   ["δοκιμαζέσθωσαν" "diuji heula"]
+   ["πρῶτον," "mimiti"]
+   ["εἶτα" "tuluy"]
+   ["διακονείτωσαν" "ngawula"]
+   ["ἀνέγκλητοι" "tanpa tuduhan"]
+   ["ὄντες." "mangta"]],
+  11
+  [["γυναῖκας" "awéwé"]
+   ["ὡσαύτως" "kitu ogé"]
+   ["σεμνάς," "mulya"]
+   ["μὴ" "ulah"]
+   ["διαβόλους," "tukang ngomongkeun goreng"]
+   ["νηφαλίους," "eling"]
+   ["πιστὰς" "tersipateun taya paeh"]
+   ["ἐν" "dina"]
+   ["πᾶσιν." "sarerea"]],
+  12
+  [["διάκονοι" "pangawula"]
+   ["ἔστωσαν" "mangta"]
+   ["μιᾶς" "hiji"]
+   ["γυναικὸς" "awéwé"]
+   ["ἄνδρες," "lalaki"]
+   ["τέκνων" "budak"]
+   ["καλῶς" "kalawan hadé"]
+   ["προϊστάμενοι" "ngawurukan"]
+   ["καὶ" "jeung"]
+   ["τῶν" "[art.]"]
+   ["ἰδίων" "sorangan"]
+   ["οἴκων·" "imah"]],
+  13
+  [["οἱ" "[art.]"]
+   ["γὰρ" "sabab"]
+   ["καλῶς" "kalawan alus"]
+   ["διακονήσαντες" "ngalayanan"]
+   ["βαθμὸν" "undak"]
+   ["ἑαυτοῖς" "pikeun dirina"]
+   ["καλὸν" "alus"]
+   ["περιποιοῦνται" "mah meunangkeun"]
+   ["καὶ" "jeung"]
+   ["πολλὴν" "gedé"]
+   ["παρρησίαν" "kabebasan nyarita"]
+   ["ἐν" "dina"]
+   ["πίστει" "imannana"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "dina"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ." "Yesus"]],
+  14
+  [["Ταῦτά" "Ieu hal-hal"]
+   ["σοι" "ka anjeun"]
+   ["γράφω," "abdi nulis"]
+   ["ἐλπίζων" "bari mengarepan"]
+   ["ἐλθεῖν" "datang"]
+   ["πρὸς" "ka"]
+   ["σὲ" "anjeun"]
+   ["τάχιον·" "leuwih gancang"]],
+  15
+  [["ἐὰν" "ménawi"]
+   ["δὲ" "tapi"]
+   ["βραδύνω," "abdi telat"]
+   ["ἵνα" "sangkan"]
+   ["εἰδῇς" "anjeun terang"]
+   ["πῶς" "kumaha"]
+   ["δεῖ" "kudu"]
+   ["ἐν" "dina"]
+   ["οἴκῳ" "imah"]
+   ["θεοῦ" "Allah"]
+   ["ἀναστρέφεσθαι," "hirip"]
+   ["ἥτις" "nu"]
+   ["ἐστὶν" "nyaéta"]
+   ["ἐκκλησία" "jamaah"]
+   ["θεοῦ" "Allah"]
+   ["ζῶντος," "nu hirup"]
+   ["στῦλος" "pilar"]
+   ["καὶ" "jeung"]
+   ["ἑδραίωμα" "pang水晶"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "kabeneran"]],
+  16
+  [["καὶ" "jeung"]
+   ["ὁμολογουμένως" "saguéd-guédna"]
+   ["μέγα" "agung"]
+   ["ἐστὶν" "nyaéta"]
+   ["τὸ" "[art.]"]
+   ["τῆς" "[art.]"]
+   ["εὐσεβείας" "kaiduhan"]
+   ["μυστήριον·" "rahasia"]
+   ["ὃς" "Anu"]
+   ["ἐφανερώθη" "kanyataan"]
+   ["ἐν" "dina"]
+   ["σαρκί," "daging"]
+   ["ἐδικαιώθη" "dibenerkeun"]
+   ["ἐν" "dina"]
+   ["πνεύματι," "Roh"]
+   ["ὤφθη" "katingali"]
+   ["ἀγγέλοις," "ka para malaikat"]
+   ["ἐκηρύχθη" "diberitakan"]
+   ["ἐν" "ka"]
+   ["ἔθνεσιν," "bangsa-bangsa"]
+   ["ἐπιστεύθη" "dipercaya"]
+   ["ἐν" "dina"]
+   ["κόσμῳ," "dunya"]
+   ["ἀνελήμφθη" "diangkat"]
+   ["ἐν" "ka"]
+   ["δόξῃ." "kamulyaan"]]}}
